@@ -18,7 +18,7 @@ CYTHON_LANGUAGE       = "c++"
 
 # For macOS
 if sys.platform == "darwin":
-    # Compilator version for better support
+    # Compiler version for better support
     os.environ.setdefault("MACOSX_DEPLOYMENT_TARGET", "10.14")
 
 # Compile arguments for better support and optimization
