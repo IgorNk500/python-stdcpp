@@ -278,7 +278,7 @@ http-client.private.env.json
 
 
 ##### GENERATOR GITIGNORE #####
-# Special GitIgnore for stl library Cython bindings generator
+# Special GitIgnore for STL library Cython bindings generator
 
 # Generator cache
 scripts/cache
