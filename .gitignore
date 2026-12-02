@@ -275,3 +275,13 @@ http-client.private.env.json
 
 # Github Copilot persisted session migrations, see: https://github.com/microsoft/copilot-intellij-feedback/issues/712#issuecomment-3322062215
 .idea/**/copilot.data.migration.*.xml
+
+
+##### GENERATOR GITIGNORE #####
+# Special GitIgnore for stl library Cython bindings generator
+
+# Generator cache
+scripts/cache
+scripts/.cache
+scripts/generator/cache
+scripts/generator/.cache
