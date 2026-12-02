@@ -1,39 +1,41 @@
 [build-system]
-    requires = ["setuptools>=42"]
+    requires = ["setuptools>=42", "Cython>=0.29.21"]
     build-backend = "setuptools.build_meta"
 
 [project]
     dynamic = ["version"]
 
-    name = "lib-name"
-    description = "lib-desc"
+    name = "stdcpp"
+    description = "STL C++ standard library bindings for Python"
     readme = "README.md"
-    keywords = ["lib-kw"]
+    keywords = ["stdc++", "stlcpp", "cppstd", "cppstl", "stlc++", "c++std", "c++stl"]
     license = "MIT"
     license-files = ["LICENSE"]
     authors = [
-        { name = "IgorNk500", email = "igornk500@outlook.com" },
-        # You need to use your data
+        { name = "IgorNk500", email = "igornk500@outlook.com" }
     ]
     requires-python = ">=3.10.0"
     classifiers = [
         "Programming Language :: Python :: 3",
+        "Programming Language :: Cython",
         "Development Status :: 1 - Planning",
-        "Natural Language :: English"
-        # ...
+        "Intended Audience :: Developers",
+        "Topic :: Software Development :: Libraries",
+        "Topic :: Software Development :: Libraries :: Python Modules"
     ]
 
-    dependencies = [
-        "..."
-    ]
+    #dependencies = [
+    #    "..."
+    #]
 
 [project.urls]
-    Homepage = "..."
-#    Documentation = ""
-    Repository = "..."
-    Issues = "..."
-    Changelog = "..."
+    Homepage      = "https://github.com/IgorNk500/python-stdcpp"
+    Documentation = "https://github.com/IgorNk500/python-stdcpp/wiki"
+    Repository    = "https://github.com/IgorNk500/python-stdcpp"
+    Issues        = "https://github.com/IgorNk500/python-stdcpp/issues"
+    Changelog     = "https://github.com/IgorNk500/python-stdcpp/blob/main/CHANGELOG.md"
 
 
 [tool.setuptools.dynamic]
-    version = {attr = "mymodule.__version__"}
+    # Auto version
+    version = {attr = "stdcpp.__version__"}

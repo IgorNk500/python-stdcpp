@@ -22,13 +22,14 @@ jobs:
     runs-on: ${{ matrix.os }}
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           submodules: recursive # Clone all submodules
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6.3.0
         with:
           python-version: "3.14"
+          cache: 'pip'
 
       - name: Install build tools
         run : |
@@ -49,13 +50,14 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           submodules: recursive # Clone all submodules
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6.3.0
         with:
           python-version: "3.14"
+          cache: 'pip'
 
       - name: Install build tools
         run: |
@@ -79,7 +81,9 @@ jobs:
       - build-sdist
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive # Clone all submodules
 
       - name: Retrieve release distributions (windows-latest)
         uses: actions/download-artifact@v4
@@ -118,7 +122,9 @@ jobs:
       - collect-dist
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive # Clone all submodules
 
       - name: Retrieve release distributions
         uses: actions/download-artifact@v4
@@ -150,6 +156,8 @@ jobs:
       - compute-hashes
     steps:
       - uses: actions/checkout@v4
+        with:
+          submodules: recursive # Clone all submodules
 
       - name: Retrieve release distributions
         uses: actions/download-artifact@v4

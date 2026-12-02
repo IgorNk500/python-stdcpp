@@ -1,1 +1,10 @@
+# Develop requirements
 
+## Build backend
+setuptools>=42
+
+## Wheel builder
+wheel
+
+## Cython compiler
+Cython>=0.29.21
